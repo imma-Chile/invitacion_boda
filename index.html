@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alejandra y Javier · 06 de marzo de 2027</title>
+<meta name="description" content="Acompáñanos en nuestro para siempre. 06 de marzo de 2027 en Lolol.">
+<meta property="og:title" content="Alejandra y Javier · 06 de marzo de 2027">
+<meta property="og:description" content="Acompáñanos en nuestro para siempre.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCF9F2">
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="img/petalos.webp">
+<link rel="preload" as="image" href="img/pov-abajo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<script>
+/* ============================================================
+   DATOS EDITABLES: todo lo que falta completar está aquí
+   ============================================================ */
+const CONFIG = {
+  // Hora de Chile en marzo = UTC-3
+  fecha: '2027-03-06T11:30:00-03:00',
+
+  // Datos que se muestran en "Ver datos de transferencia"
+  banco: {
+    'Nombre':         'Alejandra Paz Bardelli Toro',
+    'RUT':            '18.445.897-7',
+    'Banco':          'Banco Santander',
+    'Tipo de cuenta': 'Cuenta vista',
+    'N.º de cuenta':  '007016451899',
+    'Correo':         'paztoro.alejandra@gmail.com'
+  },
+
+  // Confirmaciones: las respuestas llegan a este formulario de Google.
+  // Si cambias o borras sus preguntas, hay que actualizar los números "entry".
+  formulario: {
+    url:        'https://docs.google.com/forms/d/e/1FAIpQLSczuoRskJ-SQaA0ZuZg0smE9GivGIFIUGYzJpB5XmBpVvYh_Q',
+    nombre:     'entry.1817164016',   // Nombre del invitado
+    asiste:     'entry.1324685105',   // Asistirás? (Sí / No)
+    alergia:    'entry.1434947080'    // Alergia alimentaria u otra consideración? (No / Otro: texto)
+  },
+
+  // Canción: archivo que está junto a index.html.
+  // Si no se encuentra, suena la cajita de música incluida.
+  musica: 'Bruno Mars - Marry You.mp3'
+};
+document.documentElement.classList.add('js');
+</script>
+
+<style>
+/* Todo el mundo ilustrado mide 430 unidades de ancho; --u es el tamaño de una unidad */
+:root{
+  --col:min(100vw,480px); --u:calc(var(--col)/430);
+  --crema:#FCF9F2; --papel:#FFFDF8; --salvia:#A3B18A; --salvia-honda:#4C6047; --tinta:#36412F; --tinta-2:#4F5A47;
+  --rosa:#E8C1C5; --lavanda:#D8D2E1; --oro:#C5A880; --oro-hondo:#7C5D32;
+  --letra:'Pinyon Script','Cormorant Garamond',cursive; --serif:'Cormorant Garamond',Georgia,serif; --sans:'Montserrat','Lato',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;color-scheme:light;-webkit-text-size-adjust:100%;background:#EEF1E2}
+html.cerrado{overflow:hidden}
+body{font:600 calc(var(--u)*19)/1.3 var(--serif);color:var(--tinta);overflow-x:clip;background:#EEF1E2 url(img/pasto.webp) 50% 0/calc(var(--u)*300)}
+a{color:inherit}
+p{text-wrap:pretty} h1,h2,h3{font-weight:600;text-wrap:balance}
+time,b{font-variant-numeric:lining-nums}
+:focus-visible{outline:2px solid var(--salvia-honda);outline-offset:3px}
+main{position:relative;width:var(--col);margin:auto;overflow-x:clip;background:#F1F3E6 url(img/pasto.webp) 50% 0/calc(var(--u)*300);box-shadow:0 0 60px rgba(70,80,60,.18)}
+
+/* ---------- portada ---------- */
+.portada{position:relative;z-index:1;height:100vh;height:100svh;min-height:calc(var(--u)*830);text-align:center;padding-top:calc(var(--u)*212)}
+.cielo{position:absolute;inset:0 0 calc(var(--u)*20);background:url(img/cielo.webp) 50% 0/cover;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.pueblo{position:absolute;left:calc(var(--u)*-15);width:calc(var(--u)*460);bottom:calc(var(--u)*-34);-webkit-mask:linear-gradient(#000 86%,transparent 99%);mask:linear-gradient(#000 86%,transparent 99%)}
+.nombres{position:relative;z-index:2}
+h1{font:400 calc(var(--u)*70)/.95 var(--letra);color:#2F3A2A}
+h1 span{display:block} h1 .y{font:italic 500 calc(var(--u)*24)/1 var(--serif);margin:calc(var(--u)*2) 0 calc(var(--u)*6)}
+.frase{font-style:italic;font-size:calc(var(--u)*21);margin-top:calc(var(--u)*14)}
+
+/* ---------- vista desde el carruaje ---------- */
+#asiento{position:fixed;z-index:20;top:0;bottom:0;left:50%;width:var(--col);margin-left:calc(var(--col)/-2);overflow:hidden;pointer-events:none}
+#asiento.fin{display:none}
+html.cerrado #asiento{pointer-events:auto;cursor:pointer}
+#marco{position:absolute;inset:0;transform-origin:50% 62%;display:flex;flex-direction:column;will-change:transform}
+#marco img{display:block;width:100%}
+#marco .m{flex:1;min-height:0;object-fit:fill;margin:-4px 0;position:relative;z-index:-1}
+#petalos{position:absolute;inset:0;width:100%;height:100%}
+#llave{position:absolute;right:calc(var(--u)*26);bottom:calc(var(--u)*4 + env(safe-area-inset-bottom)*.4);width:calc(var(--u)*158);padding:0;border:0;background:none;color:var(--tinta);cursor:pointer;pointer-events:auto;transform-origin:42% 4%;animation:mece 3.4s ease-in-out infinite;filter:drop-shadow(0 8px 8px rgba(60,60,40,.25))}
+#llave img{display:block;width:100%}
+#llave span{position:absolute;left:43%;top:47%;width:49%;height:42%;display:grid;place-items:center;rotate:-7deg;font:italic 600 calc(var(--u)*18.5)/1.05 var(--serif)}
+@keyframes mece{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(3deg)}}
+.trote{animation:trote .42s ease-in-out 5}
+@keyframes trote{50%{transform:translateY(calc(var(--u)*5))}}
+
+/* ---------- mundo ---------- */
+#mundo{position:relative;height:calc(var(--u)*6880)}
+#via{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.d,.b{position:absolute;left:calc(var(--x)*var(--u));top:calc(var(--y)*var(--u));width:calc(var(--w)*var(--u))}
+.d{pointer-events:none;height:auto} .bajo{z-index:1} .alto{z-index:6} .b{z-index:4}
+.ap{opacity:0;transform:translateY(12px);transition:opacity .9s,transform 1s cubic-bezier(.2,.8,.3,1)}
+.ap.visto{opacity:1;transform:none}
+#carruaje{position:absolute;left:0;top:0;width:100px;height:100px;margin:-50px 0 0 -50px;z-index:5;pointer-events:none;will-change:transform}
+#carruaje img{position:absolute;left:50%;top:50%;translate:-50% -50%;transition:opacity .28s,transform .4s;filter:saturate(1.15) contrast(1.05) drop-shadow(0 5px 3px rgba(80,60,50,.3))}
+#carruaje .lado{width:100px} #carruaje .frente{width:68px;opacity:0}
+#carruaje.f .frente{opacity:1} #carruaje.f .lado{opacity:0}
+
+.txt h2{font:400 calc(var(--u)*41)/.98 var(--letra);color:#2F3A2A}
+.txt p{margin-top:calc(var(--u)*7)}
+.txt .it{font-style:italic;color:var(--oro-hondo);font-size:calc(var(--u)*21)}
+.lema{font-style:italic;font-size:calc(var(--u)*24);line-height:1.22;text-align:center}
+
+.lienzo{z-index:7;text-align:center}
+.lienzo>img{display:block;width:100%}
+.lienzo>div{position:absolute;inset:33% 9% 29%;display:grid;place-content:center;justify-items:center}
+.lienzo h2{font:600 calc(var(--u)*29)/1.05 var(--serif)}
+.lienzo p{font-style:italic;font-size:calc(var(--u)*20);line-height:1.1}
+.cuenta{display:flex;gap:calc(var(--u)*17)}
+.cuenta b{display:block;font-size:calc(var(--u)*37);line-height:.85;font-weight:600;min-width:1.25em;font-variant-numeric:lining-nums tabular-nums}
+.cuenta span{font-size:calc(var(--u)*16.5);line-height:1.1}
+
+.letrero img{display:block;width:100%}
+.letrero div{position:absolute;inset:9% 12% 49%;display:grid;place-content:center;text-align:center;color:#FBF4E3}
+.letrero time{font-size:calc(var(--u)*31);line-height:.95;font-weight:600}
+.letrero h3{white-space:nowrap;font-size:calc(var(--u)*18.5);line-height:1.05;font-weight:600}
+
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:max(40px,calc(var(--u)*46));padding:.4em .7em;border-radius:999px;border:1px solid var(--salvia-honda);background:var(--salvia-honda);color:var(--papel);font:600 calc(var(--u)*18.5)/1.05 var(--serif);text-decoration:none;text-align:center;cursor:pointer;transition:background .25s}
+.btn:hover{background:#3D4F39} .btn.claro{background:var(--papel);color:var(--tinta);border-color:var(--oro)} .btn.claro:hover{background:#F6EEDF} .btn[disabled]{opacity:.6}
+.botones{display:grid;gap:calc(var(--u)*9);margin-top:calc(var(--u)*13)}
+
+.rotulo{position:absolute;z-index:1;display:grid;place-items:center;white-space:nowrap;font:italic 700 calc(var(--u)*14.5)/1 var(--serif)}
+.centro h2,.centro .it{text-align:center}
+.paleta{list-style:none;padding:0;display:flex;justify-content:space-between;margin:calc(var(--u)*12) 0 calc(var(--u)*4)}
+.paleta i{display:block;width:calc(var(--u)*36);height:calc(var(--u)*36);border-radius:50%;border:2px solid var(--papel);background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.55),transparent 55%),radial-gradient(circle at 70% 76%,rgba(90,70,60,.14),transparent 58%),var(--c);box-shadow:0 2px 5px rgba(70,60,40,.2)}
+
+/* ---------- jardín y confirmación ---------- */
+.jardin{position:absolute;left:0;right:0;top:calc(var(--u)*5674);bottom:0;background:linear-gradient(rgba(163,177,138,.62),rgba(163,177,138,.42) 70%,rgba(163,177,138,.6))}
+.ovalo{display:grid;align-content:center;min-height:calc(var(--u)*640);padding:calc(var(--u)*62) calc(var(--u)*46);background:var(--crema);border:calc(var(--u)*9) solid var(--rosa);outline:1px solid var(--oro);border-radius:50%/calc(var(--u)*150);text-align:center}
+form{display:grid;gap:calc(var(--u)*13);margin-top:calc(var(--u)*12);text-align:left}
+label,legend{font-size:max(15px,calc(var(--u)*19));padding:0}
+.opc{font-style:italic;font-weight:500}
+input[type=text]{width:100%;padding:.4rem .2rem;border:0;border-bottom:1px solid #8E8468;border-radius:0;background:none;color:var(--tinta);font:500 16px/1.4 var(--sans)}
+fieldset{border:0;padding:0;min-width:0}
+.sino{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*10);margin-top:calc(var(--u)*6)}
+.sino label{position:relative;cursor:pointer}
+.sino input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.sino span{display:grid;place-items:center;min-height:44px;border:1px solid #8E8468;border-radius:999px;background:var(--papel)}
+.sino input:checked+span{background:var(--salvia-honda);border-color:var(--salvia-honda);color:var(--papel)}
+.sino input:focus-visible+span{outline:2px solid var(--salvia-honda);outline-offset:3px}
+#extras{display:grid;gap:calc(var(--u)*13)} #extras[hidden]{display:none}
+#aviso{text-align:center;font-size:max(15px,calc(var(--u)*18));line-height:1.2} #aviso.error{color:#8C3A44}
+.cierre{text-align:center} .cierre h2{font-size:calc(var(--u)*50)}
+
+#sonido{position:fixed;z-index:30;right:calc(max(0px,50vw - var(--col)/2) + 10px);top:calc(10px + env(safe-area-inset-top));width:44px;height:44px;border-radius:50%;border:1px solid var(--oro);background:var(--papel);color:var(--salvia-honda);display:grid;place-items:center;cursor:pointer;padding:0}
+#sonido svg{width:20px;height:20px} .trazo{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#sonido .ondas{display:none}#sonido[aria-pressed=true] .ondas{display:block}#sonido[aria-pressed=true] .mudo{display:none}
+
+dialog{margin:auto;width:min(420px,calc(100% - 32px));max-height:92vh;border:1px solid var(--oro);border-radius:22px;background:var(--papel);color:var(--tinta);padding:1.5rem 1.4rem 1.3rem;font:500 1rem/1.4 var(--sans)}
+dialog::backdrop{background:rgba(60,70,55,.5)}
+dialog h2{font:400 2.4rem/1 var(--letra)}
+dialog .btn{font-size:1.15rem} dl{margin:1rem 0 .3rem} dl div{padding:.5rem 0;border-top:1px solid #E9DECB} dt{font-size:.82rem;color:var(--tinta-2);font-weight:400} dd{margin:0;overflow-wrap:anywhere}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script>if(!location.hash){document.documentElement.classList.add('cerrado')}</script>
+
+<button id="sonido" type="button" aria-pressed="false" aria-label="Música">
+  <svg viewBox="0 0 24 24" class="trazo" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><g class="ondas"><path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></g><path class="mudo" d="m16 9.500 5 5m0-5-5 5"/></svg>
+</button>
+
+<!-- Vista desde el asiento del carruaje, con la ventana cubierta de pétalos -->
+<div id="asiento">
+  <canvas id="petalos" aria-hidden="true"></canvas>
+  <div id="marco"><img src="img/pov-arriba.webp" alt=""><img class="m" src="img/pov-medio.webp" alt=""><img class="s" src="img/pov-abajo.webp" alt=""></div>
+  <button id="llave" type="button"><img src="img/llave.webp" alt=""><span>Toca para abrir</span></button>
+</div>
+
+<main>
+  <header class="portada" id="portada">
+    <div class="cielo"></div>
+    <img class="pueblo" src="img/pueblo.webp" alt="Iglesia de Lolol entre viñedos, palmas y rosas">
+    <div class="nombres">
+      <h1><span>Alejandra</span> <span class="y">y</span> <span>Javier</span></h1>
+      <p class="frase">Acompáñanos en nuestro para siempre</p>
+    </div>
+  </header>
+
+  <div id="mundo">
+    <div class="jardin"></div>
+    <svg id="via" viewBox="0 0 430 6880" aria-hidden="true"></svg>
+    <div id="carruaje"><img class="lado" src="img/carruaje.webp" alt="Alejandra y Javier en un carruaje con flores tirado por dos caballos blancos"><img class="frente" src="img/frente.webp" alt=""></div>
+    <img class="d bajo" src="img/vinedo.webp" alt="" style="--x:-34;--y:470;--w:150" loading="lazy" decoding="async"><img class="d bajo" src="img/vinedo.webp" alt="" style="--x:-34;--y:692;--w:150" loading="lazy" decoding="async"><img class="d bajo" src="img/vinedo.webp" alt="" style="--x:-34;--y:914;--w:150" loading="lazy" decoding="async"><img class="d bajo" src="img/vinedo.webp" alt="" style="--x:314;--y:470;--w:150" loading="lazy" decoding="async"><img class="d bajo" src="img/vinedo.webp" alt="" style="--x:314;--y:692;--w:150" loading="lazy" decoding="async"><img class="d bajo" src="img/vinedo.webp" alt="" style="--x:314;--y:914;--w:150" loading="lazy" decoding="async"><img class="d alto" src="img/farol.webp" alt="" style="--x:88;--y:720;--w:32" loading="lazy" decoding="async"><img class="d alto" src="img/farol.webp" alt="" style="--x:308;--y:720;--w:32" loading="lazy" decoding="async"><img class="d alto" src="img/palma.webp" alt="" style="--x:352;--y:20;--w:110" loading="lazy" decoding="async"><img class="d bajo" src="img/rosas.webp" alt="" style="--x:-22;--y:60;--w:110" loading="lazy" decoding="async"><img class="d bajo" src="img/olivo.webp" alt="" style="--x:-40;--y:360;--w:120" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:372;--y:395;--w:86" loading="lazy" decoding="async"><img class="d bajo" src="img/rotonda.webp" alt="" style="--x:150;--y:1158;--w:130" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:-62;--y:1010;--w:170" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:330;--y:1010;--w:160" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:345;--y:1330;--w:110" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:-58;--y:1330;--w:150" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:-30;--y:1625;--w:96" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:348;--y:1590;--w:130" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:-66;--y:1850;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:366;--y:1822;--w:96" loading="lazy" decoding="async"><img class="d alto" src="img/palma.webp" alt="" style="--x:350;--y:2060;--w:112" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:-30;--y:2090;--w:94" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:-58;--y:2310;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/palma.webp" alt="" style="--x:-44;--y:2520;--w:110" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:360;--y:2560;--w:104" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:376;--y:3130;--w:90" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:-66;--y:3215;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/palma.webp" alt="" style="--x:340;--y:3160;--w:112" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:-62;--y:3640;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:356;--y:3762;--w:104" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:356;--y:4590;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/rosas.webp" alt="" style="--x:-26;--y:4620;--w:100" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:-78;--y:5190;--w:140" loading="lazy" decoding="async"><img class="d alto" src="img/olivo.webp" alt="" style="--x:330;--y:5335;--w:150" loading="lazy" decoding="async"><img class="d alto" src="img/jacaranda.webp" alt="" style="--x:-50;--y:5365;--w:150" loading="lazy" decoding="async">
+
+    <p class="b lema ap" style="--x:12;--y:172;--w:196">Junto a nuestras familias, te invitamos a hacer este camino con nosotros</p>
+
+    <section class="b lienzo" style="--x:-4;--y:545;--w:438"><img src="img/lienzo.webp" alt=""><div><p>Sábado</p><h2><time datetime="2027-03-06">06 de marzo de 2027</time></h2></div></section>
+    <section class="b lienzo" style="--x:-4;--y:835;--w:438" aria-labelledby="t1"><img src="img/lienzo.webp" alt=""><div><p id="t1">Nos casamos en</p>
+      <div class="cuenta" role="timer" aria-live="off"><div><b data-u="d">0</b><span>días</span></div><div><b data-u="h">00</b><span>horas</span></div><div><b data-u="m">00</b><span>min</span></div><div><b data-u="s">00</b><span>seg</span></div></div></div></section>
+
+    <article class="b letrero ap" style="--x:214;--y:1470;--w:206"><img src="img/letrero.webp" alt="" loading="lazy"><div><time datetime="12:00">12:00</time><h3>Ceremonia</h3></div></article><article class="b letrero ap" style="--x:5;--y:1700;--w:206"><img src="img/letrero.webp" alt="" loading="lazy"><div><time datetime="13:30">13:30</time><h3>Aperitivo</h3></div></article><article class="b letrero ap" style="--x:214;--y:1930;--w:206"><img src="img/letrero.webp" alt="" loading="lazy"><div><time datetime="14:15">14:15</time><h3>Almuerzo</h3></div></article><article class="b letrero ap" style="--x:5;--y:2160;--w:206"><img src="img/letrero.webp" alt="" loading="lazy"><div><time datetime="16:00">16:00</time><h3>Torta y sobremesa</h3></div></article><article class="b letrero ap" style="--x:214;--y:2390;--w:206"><img src="img/letrero.webp" alt="" loading="lazy"><div><time datetime="18:00">18:00</time><h3>Finalización</h3></div></article>
+
+    <img class="d casa" src="img/iglesia.webp" alt="" style="--x:-10;--y:2672;--w:252" loading="lazy" decoding="async">
+    <section class="b txt ap" style="--x:16;--y:2846;--w:204"><h2 style="font-size:calc(var(--u)*36)">Iglesia Natividad de María de Lolol</h2><p class="it">Ceremonia</p>
+      <div class="botones"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Iglesia%20Natividad%20de%20Mar%C3%ADa%2C%20Lolol%2C%20Chile">Abrir en Google Maps</a><a class="btn claro" target="_blank" rel="noopener" href="https://waze.com/ul?ll=-34.7281634%2C-71.6444193&amp;navigate=yes">Abrir en Waze</a></div></section>
+
+    <img class="d casa" src="img/vina.webp" alt="" style="--x:192;--y:3330;--w:252" loading="lazy" decoding="async">
+    <section class="b txt ap centro" style="--x:212;--y:3500;--w:204"><h2>Viña Santa Cruz</h2><p class="it">Almuerzo</p>
+      <div class="botones"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Vi%C3%B1a%20Santa%20Cruz%2C%20Lolol%2C%20Chile">Abrir en Google Maps</a><a class="btn claro" target="_blank" rel="noopener" href="https://waze.com/ul?ll=-34.7029353%2C-71.5722675&amp;navigate=yes">Abrir en Waze</a></div></section>
+
+    <div class="b" style="--x:6;--y:3862;--w:216"><img src="img/tienda.webp" alt="" loading="lazy" style="display:block;width:100%"><span class="rotulo" style="left:36.5%;width:37.5%;top:43.3%;height:5.9%">Dress code</span></div>
+    <section class="b txt ap centro" style="--x:14;--y:4170;--w:210"><h2>Garden Party Formal</h2>
+      <ul class="paleta" aria-label="Colores sugeridos: verde salvia, rosa empolvado, lavanda, dorado champagne y celeste"><li><i style="--c:#A3B18A"></i></li><li><i style="--c:#E8C1C5"></i></li><li><i style="--c:#D8D2E1"></i></li><li><i style="--c:#C5A880"></i></li><li><i style="--c:#C6D6E0"></i></li></ul>
+      <p><b>Ellas:</b> vestidos largos en tonos pastel claro o florales.</p><p><b>Ellos:</b> traje claro y corbata.</p><p>Blanco reservado para la novia.</p><p>¡El negro se queda en la casa!</p></section>
+
+    <img class="d casa" src="img/carrito.webp" alt="" style="--x:204;--y:4735;--w:222" loading="lazy" decoding="async">
+    <section class="b txt ap centro" style="--x:212;--y:4991;--w:204"><h2>Mesa de regalos</h2><p>Que nos acompañes es el mejor regalo. Si quieres tener un detalle, lo agradecemos de corazón.</p>
+      <div class="botones"><button class="btn" id="verBanco" type="button">Datos de transferencia</button><a class="btn claro" target="_blank" rel="noopener" href="https://www.checkinlove.com/MatriAleyJavier/">Lista de regalos</a></div></section>
+
+    <img class="d alto" src="img/baranda.webp" alt="" style="--x:-15;--y:5545;--w:460" loading="lazy" decoding="async">
+    <section class="b txt ovalo" style="--x:14;--y:5745;--w:402" aria-labelledby="t6"><h2 id="t6">¿Nos acompañas?</h2>
+      <form id="rsvp">
+        <div><label for="nombre">Nombre completo</label><input type="text" id="nombre" name="nombre" autocomplete="name" required maxlength="120"></div>
+        <fieldset><legend>¿Asistes?</legend><div class="sino"><label><input type="radio" name="asiste" value="Sí" required><span>Sí, ahí estaré</span></label><label><input type="radio" name="asiste" value="No"><span>No podré</span></label></div></fieldset>
+        <div id="extras">
+          <div><label for="dieta">Restricciones alimentarias <span class="opc">(opcional)</span></label><input type="text" id="dieta" name="restricciones" maxlength="300"></div>
+        </div>
+        <button class="btn" type="submit">Confirmar asistencia</button>
+        <p id="aviso" role="status"></p>
+      </form></section>
+    <footer class="b txt cierre" style="--x:0;--y:6412;--w:430"><h2>Nos vemos en Lolol</h2></footer>
+    <img class="d bajo" src="img/fuente.webp" alt="" style="--x:0;--y:6474;--w:430" loading="lazy" decoding="async">
+  </div>
+</main>
+
+<dialog id="banco" aria-labelledby="tb"><h2 id="tb">Datos de transferencia</h2><dl id="listaBanco"></dl>
+  <div class="botones"><button class="btn" id="copiar" type="button">Copiar datos</button><button class="btn claro" id="cerrar" type="button">Cerrar</button></div></dialog>
+
+<script>
+(() => {
+const $ = s => document.querySelector(s);
+const raiz=document.documentElement, calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lim = (v,a,b) => Math.min(b, Math.max(a, v));
+history.scrollRestoration='manual';
+
+/* ---------- camino (en unidades de 430 de ancho) ---------- */
+const PUNTOS=[[212,-138],[240,-70],[218,10],[322,235],[322,315],[215,510],[215,1020],[98,1200],[215,1375],
+ [108,1555],[322,1785],[108,2015],[322,2245],[108,2475],[326,2740],[326,3172],[104,3410],[104,3735],[326,3955],[326,4560],[104,4790],[104,5245],[215,5445],[215,5490]];
+// cada tramo: arco, recta y arco, para que las orillas queden redondeadas
+const RADIO=97;
+function tramo([ax,ay],[bx,by]){
+  const d=Math.abs(bx-ax),h=by-ay,g=Math.sign(bx-ax); if(!d) return {d:`L${bx} ${by}`,p:[[bx,by]]};
+  let R=Math.min(RADIO,(h*h+d*d)/(4*d)*.999),lo=Math.atan2(d,h),hi=2*Math.atan2(d,h);
+  const S=f=>(d-2*R*(1-Math.cos(f)))/Math.sin(f), Hh=f=>2*R*Math.sin(f)+S(f)*Math.cos(f);
+  for(let i=0;i<40;i++){const m=(lo+hi)/2; Hh(m)>h?lo=m:hi=m;}
+  const f=(lo+hi)/2,s=S(f),x1=ax+g*R*(1-Math.cos(f)),y1=ay+R*Math.sin(f),x2=x1+g*s*Math.sin(f),y2=y1+s*Math.cos(f),p=[];
+  for(let k=1;k<=16;k++){const t=f*k/16;p.push([ax+g*R*(1-Math.cos(t)),ay+R*Math.sin(t)]);}
+  for(let k=1;k<=16;k++) p.push([x1+(x2-x1)*k/16,y1+(y2-y1)*k/16]);
+  for(let k=15;k>=0;k--){const t=f*k/16;p.push([bx-g*R*(1-Math.cos(t)),by-R*Math.sin(t)]);}
+  return {d:`A${R} ${R} 0 0 ${g>0?0:1} ${x1} ${y1}L${x2} ${y2}A${R} ${R} 0 0 ${g>0?1:0} ${bx} ${by}`,p};
+}
+const P=[]; { let len=0,[px,py]=PUNTOS[0]; P.push({x:px,y:py,l:0});
+  for(let i=1;i<PUNTOS.length;i++){ const [ax,ay]=PUNTOS[i-1],t=tramo(PUNTOS[i-1],PUNTOS[i]); let q=t.p; if(q.length===1){const n=Math.ceil((q[0][1]-ay)/8);q=Array.from({length:n},(_,k)=>[ax,ay+(q[0][1]-ay)*(k+1)/n]);}
+    for(const [x,y] of q){ len+=Math.hypot(x-px,y-py); P.push({x,y,l:len}); px=x;py=y; } }
+  let dir=1,f=true;
+  P.forEach((p,i)=>{ const q=P[Math.min(i+4,P.length-1)],o=P[Math.max(0,i-4)],a=(q.x-o.x)/Math.max(1,Math.hypot(q.x-o.x,q.y-o.y));
+    f=f?Math.abs(a)<.34:Math.abs(a)<.16; if(Math.abs(a)>.16) dir=Math.sign(a);
+    p.f=f; p.dir=dir; p.a=a; p.s=.5+.5*lim((p.y+138)/330,0,1); });
+}
+const R=PUNTOS.slice(2);
+const cuerpo=R.reduce((d,p,i)=>i?d+tramo(R[i-1],p).d:`M218 -34L${p[0]} ${p[1]}`,'')+'L215 5678';
+const capa=(w,c,o='')=>`<path d="${cuerpo}" fill="none" stroke="${c}" stroke-width="${w}" ${o}/><circle cx="215" cy="1200" r="${w/2+93}" fill="${c}" ${o}/>`;
+$('#via').innerHTML=`<defs><pattern id="ado" width="190" height="190" patternUnits="userSpaceOnUse"><image href="img/adoquin.webp" width="190" height="190" preserveAspectRatio="none"/></pattern></defs>`
+ +capa(196,'#8E9C74','opacity=".28"')+capa(186,'#FBF5E8')+capa(178,'#C5A880','opacity=".75"')+capa(175.500,'#F6EBDD')+capa(168,'url(#ado)')
+ +`<path d="M0 5500h430v178H0z" fill="url(#ado)"/><path d="M0 5500h430" stroke="#FBF5E8" stroke-width="9"/><path d="M136 5490h158v20H136z" fill="url(#ado)"/>`;
+function idx(c,v){let a=0,b=P.length-1;while(a<b){const m=(a+b)>>1;P[m][c]<v?a=m+1:b=m}return a}
+function en(c,v){const i=idx(c,v),q=P[i],p=P[Math.max(0,i-1)],r=q[c]-p[c],t=r?lim((v-p[c])/r,0,1):0,o={dir:q.dir,f:q.f};for(const k of ['x','y','l','s','a'])o[k]=p[k]+(q[k]-p[k])*t;return o}
+
+/* ---------- el scroll mueve la vista y el carruaje ---------- */
+const car=$('#carruaje'), lado=car.querySelector('.lado'), mundo=$('#mundo'), asiento=$('#asiento'), marco=$('#marco'), llave=$('#llave');
+const [arriba,medio,abajo]=marco.children, aps=[...document.querySelectorAll('.ap')];
+let U=1, L=null, raf=0, antes=0, abierto=false;
+const pedir=()=>{ if(!raf) raf=requestAnimationFrame(cuadro); };
+function medir(){ U=mundo.offsetWidth/430; aps.forEach(e=>e._t=e.offsetTop/U); pedir(); }
+function cuadro(t){
+  raf=0; const dt=Math.min(.05,antes?(t-antes)/1000:.016); antes=t;
+  const vh=innerHeight, k=lim(scrollY/(vh*.62),0,1);
+  // el asiento queda atrás mientras partimos
+  if(abierto){ asiento.classList.toggle('fin',k>=1);
+    marco.style.transform=`scale(${1+k*.45})`; arriba.style.transform=`translateY(${-k*75}%)`; abajo.style.transform=`translateY(${k*95}%)`;
+    medio.style.opacity=1-k*1.6; llave.style.translate=`0 ${k*vh*.6}px`; }
+  const meta=en('y',(scrollY+vh*.6-mundo.offsetTop)/U).l; let v=0;
+  if(L===null||calmo) L=meta; else { const a=L; L=lim(L,meta-280,meta+280); L+=(meta-L)*(1-Math.exp(-dt*7)); if(Math.abs(meta-L)<.3) L=meta; v=Math.abs(L-a); }
+  const p=en('l',L), bote=calmo?0:Math.abs(Math.sin(L/13))*Math.min(2.4,v*.5);
+  car.style.transform=`translate3d(${p.x*U}px,${(p.y-bote)*U}px,0) rotate(${calmo||p.f?0:(p.a*3).toFixed(2)}deg) scale(${(1.44*p.s*U).toFixed(4)})`;
+  car.classList.toggle('f',p.f); lado.style.transform=`scaleX(${p.dir})`;
+  const ve=(scrollY+vh*.86-mundo.offsetTop)/U; for(const e of aps) if(e._t<ve) e.classList.add('visto');
+  if(L!==meta) pedir(); else antes=0;
+}
+addEventListener('scroll',pedir,{passive:true}); addEventListener('resize',()=>{medir(); if(!abierto) cubrir();});
+medir(); document.fonts?.ready.then(medir);
+
+/* ---------- pétalos sobre la ventana ---------- */
+const cv=$('#petalos'), cx=cv.getContext('2d'), hoja=new Image(); let pets=[];
+function cubrir(){
+  const w=asiento.clientWidth,h=asiento.clientHeight,d=Math.min(2,devicePixelRatio||1); cv.width=w*d;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);
+  const paso=w/12, y0=w*.12, y1=h-w*.42; pets=[];
+  for(let capa=0;capa<2;capa++) for(let y=y0;y<y1;y+=paso*.8) for(let x=-paso/2;x<w+paso;x+=paso){
+    const n=Math.random(); pets.push({x:x+(Math.random()-.5)*paso*.9+(capa?paso/2:0),y:y+(Math.random()-.5)*paso*.8,r:Math.random()*6.3,t:paso*(1.35+Math.random()*.6),
+      i:n<.24?0:n<.42?1:n<.56?2:n<.7?3:n<.8?4:n<.89?5:n<.92?6:n<.94?7:8, o:Math.random()}); }
+  pets.sort(()=>Math.random()-.5); pintar();
+}
+function pintar(){ const w=asiento.clientWidth,h=asiento.clientHeight; cx.clearRect(0,0,w,h);
+  for(const p of pets){ if(p.fuera) continue; cx.globalAlpha=p.al??1; cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r); cx.drawImage(hoja,p.i*160,0,160,160,-p.t/2,-p.t/2,p.t,p.t); cx.restore(); } cx.globalAlpha=1; }
+hoja.onload=cubrir; hoja.src='img/petalos.webp';
+function abrir(){
+  if(abierto) return; abierto=true;
+  if(son.getAttribute('aria-pressed')!=='true') son.click(); // la música parte al abrir
+  const w=asiento.clientWidth,h=asiento.clientHeight,c=w/2, piv=h-w*.5;
+  const libre=()=>{ raiz.classList.remove('cerrado'); llave.querySelector('span').textContent='Desliza para partir'; pedir(); };
+  if(calmo){ cv.remove(); return libre(); }
+  abajo.classList.add('trote');
+  // dos ráfagas que barren desde el centro hacia los lados, como un parabrisas
+  for(const p of pets){ const s=p.x<c?-1:1, ang=Math.atan2(Math.abs(p.x-c),Math.max(10,piv-p.y))/(Math.PI/2);
+    p.s=s; p.sale=(p.o<.68?.15:1.15)+ang*.75+(p.y<h*.3?.12:0); p.vx=s*(260+Math.random()*420); p.vy=-150-Math.random()*220; p.vr=(Math.random()-.5)*9; }
+  let t0=0,ant=0; requestAnimationFrame(function f(t){ if(!t0){t0=ant=t;} const s=(t-t0)/1000,dt=Math.min(.04,(t-ant)/1000); ant=t; let quedan=0;
+    for(const p of pets){ if(p.fuera) continue; if(s>p.sale){ p.vx+=p.s*500*dt; p.vy+=520*dt; p.x+=p.vx*dt; p.y+=p.vy*dt; p.r+=p.vr*dt; if(p.x<-90||p.x>w+90||p.y>h+90){p.fuera=true;continue;} } quedan++; }
+    pintar(); if(s>2.1&&raiz.classList.contains('cerrado')) libre(); if(quedan) requestAnimationFrame(f); else { cv.remove(); } });
+}
+asiento.addEventListener('click',()=>{ if(!abierto) abrir(); else if(scrollY<50) partir(); });
+document.addEventListener('touchmove',e=>{ if(raiz.classList.contains('cerrado')) e.preventDefault(); },{passive:false});
+if(!raiz.classList.contains('cerrado')){ abierto=true; cv.remove(); }
+function partir(){ if(raiz.classList.contains('cerrado')) return; const a=scrollY,b=innerHeight*.75; if(calmo) return scrollTo(0,b);
+  let t0=0,sigue=true; ['wheel','touchstart','keydown'].forEach(e=>addEventListener(e,()=>sigue=false,{once:true,passive:true}));
+  requestAnimationFrame(function f(t){ if(!sigue) return; t0=t0||t; const k=Math.min(1,(t-t0)/2400),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; scrollTo(0,a+(b-a)*e); if(k<1) requestAnimationFrame(f); }); }
+
+/* ---------- cuenta regresiva ---------- */
+const fin=new Date(CONFIG.fecha).getTime(), u=k=>document.querySelector(`[data-u=${k}]`);
+function reloj(){
+  const s=Math.max(0,Math.floor((fin-Date.now())/1000)), z=n=>String(n).padStart(2,'0');
+  u('d').textContent=Math.floor(s/86400); u('h').textContent=z(Math.floor(s/3600)%24);
+  u('m').textContent=z(Math.floor(s/60)%60); u('s').textContent=z(s%60);
+  if(!s){ $('#t1').textContent='¡Llegó el día!'; clearInterval(tic); }
+}
+const tic=setInterval(reloj,1000); reloj();
+
+/* ---------- datos bancarios ---------- */
+const dlg=$('#banco');
+for(const [k,v] of Object.entries(CONFIG.banco)){
+  const d=document.createElement('div'),a=document.createElement('dt'),b=document.createElement('dd');
+  a.textContent=k;b.textContent=v;d.append(a,b);$('#listaBanco').append(d);
+}
+$('#verBanco').onclick=()=>dlg.showModal();
+$('#cerrar').onclick=()=>dlg.close();
+dlg.onclick=e=>{ if(e.target!==dlg) return; const r=dlg.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dlg.close(); };
+$('#copiar').onclick=async e=>{
+  const txt=Object.entries(CONFIG.banco).map(([k,v])=>`${k}: ${v}`).join('\n'), b=e.currentTarget; let ok=true;
+  try{ await navigator.clipboard.writeText(txt); }
+  catch{ const t=document.createElement('textarea'); t.value=txt; dlg.append(t); t.select(); ok=document.execCommand('copy'); t.remove(); }
+  b.textContent=ok?'Datos copiados':'No se pudo copiar. Mantén presionado el texto';
+  setTimeout(()=>b.textContent='Copiar datos',2400);
+};
+
+/* ---------- confirmación de asistencia ---------- */
+const form=$('#rsvp'), aviso=$('#aviso');
+form.addEventListener('change',e=>{ if(e.target.name==='asiste') $('#extras').hidden=e.target.value==='No'; });
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const f=new FormData(form), va=f.get('asiste')==='Sí', nombre=f.get('nombre').trim();
+  const di=(t,err)=>{aviso.className=err?'error':'';aviso.textContent=t};
+  if(!nombre){ di('Escribe tu nombre completo para confirmar.',true); $('#nombre').focus(); return; }
+  if(!va){ f.delete('restricciones'); }
+  const G=CONFIG.formulario, b=form.querySelector('[type=submit]'), dieta=(f.get('restricciones')||'').trim();
+  const d=new URLSearchParams({[G.nombre]:nombre,[G.asiste]:va?'Sí':'No',[G.alergia]:dieta?'__other_option__':'No'});
+  if(dieta) d.set(G.alergia+'.other_option_response',dieta);
+  b.disabled=true; b.textContent='Enviando…';
+  try{
+    // Google no permite leer su respuesta desde otra página: aquí solo se detectan fallas de conexión
+    await fetch(G.url+'/formResponse',{method:'POST',mode:'no-cors',body:d});
+    form.reset(); $('#extras').hidden=false;
+    di(va?`¡Gracias, ${nombre}! Nos vemos en Lolol.`:`Gracias por avisarnos, ${nombre}. Te vamos a extrañar.`);
+  }catch{ di('No pudimos enviar tu respuesta. Revisa tu conexión e inténtalo otra vez.',true); }
+  b.disabled=false; b.textContent='Confirmar asistencia';
+});
+
+/* ---------- música ---------- */
+const son=$('#sonido'); let ctx,gan,audio,turno=0,prox=0,paso=0;
+// Canon de Pachelbel (dominio público) como cajita de música
+const ACORDES=[[50,62,66,69],[45,61,64,69],[47,59,62,66],[42,57,61,66],[43,59,62,67],[50,62,66,69],[43,59,62,67],[45,61,64,69]];
+const MELODIA=[78,76,74,73,71,69,71,73, 74,73,71,69,67,66,67,64];
+function nota(n,t,v,d){
+  for(const [m,g] of [[1,1],[3,.12]]){ const o=ctx.createOscillator(),a=ctx.createGain(); o.frequency.value=440*2**((n-69)/12)*m;
+    a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(v*g,t+.012);a.gain.exponentialRampToValueAtTime(.0001,t+d/m);o.connect(a).connect(gan);o.start(t);o.stop(t+d); }
+}
+function programar(){
+  while(prox<ctx.currentTime+.7){
+    const c=ACORDES[(paso>>2)%8], k=paso%4;
+    nota(c[[0,1,2,3][k]]+(k?12:0),prox,k?.055:.1,2.2);
+    if(!k) nota(MELODIA[(paso>>2)%16]+12,prox,.1,3);
+    prox+=.4; paso++;
+  }
+}
+async function cajita(on){
+  if(!ctx){ if(!on) return; ctx=new (window.AudioContext||webkitAudioContext)(); gan=ctx.createGain(); gan.gain.value=.8; gan.connect(ctx.destination); }
+  clearInterval(turno);
+  if(on){ await ctx.resume(); prox=Math.max(prox,ctx.currentTime+.08); programar(); turno=setInterval(programar,250); } else await ctx.suspend();
+}
+if(CONFIG.musica){ audio=Object.assign(new Audio(encodeURI(CONFIG.musica)),{loop:true,volume:.55,preload:'auto'}); audio.addEventListener('error',()=>audio=null); }
+son.onclick=async()=>{
+  const on=son.getAttribute('aria-pressed')!=='true'; son.setAttribute('aria-pressed',on);
+  try{
+    if(!on){ audio?.pause(); await cajita(false); }
+    else if(audio){ try{ await audio.play(); }catch(e){ if(e.name==='NotAllowedError'||e.name==='AbortError') throw e; await cajita(true); } }
+    else await cajita(true);
+  }catch{ son.setAttribute('aria-pressed',false); }
+};
+document.addEventListener('visibilitychange',()=>{ if(document.hidden&&son.getAttribute('aria-pressed')==='true') son.click(); });
+
+})();
+</script>
+</body>
+</html>
